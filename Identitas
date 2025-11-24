@@ -1,0 +1,30 @@
+package praktikum13;
+
+public class Praktikum13 {
+
+    public static void main(String[] args) {
+        // TODO code application logic here
+        // Variabel yang masuk kedalam main dan fungsi yang lainnya disebut variabel lokal
+        // Mengisi Identitas diri
+        // Membuat Variabel
+        String nama, alamat;
+        int usia; 
+        double tinggi, bb;
+
+        // Mengisi data
+        nama = "Apreliani Islamiaty Zulaikha";
+        usia = 19;
+        alamat = "Jl. Mastrip Timur No. 84";
+        tinggi = 156;
+        bb = 45;
+
+        // Menampilkan ke layar
+        System.out.println("Nama : " + nama);
+        System.out.println("usia : " + usia + " tahun");
+        System.out.println("alamat : " + alamat);
+        System.out.println("tinggi : " + tinggi + " cm");
+        System.out.println("bb : " + bb + " kg");
+
+    }
+    
+}
